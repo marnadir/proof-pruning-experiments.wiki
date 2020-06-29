@@ -1,0 +1,1 @@
+This project contains programs and scripts for performing experiments on pruning proofs algorithms from PULi and other related tools. It also contains utilities for collecting statistics and processing the experiment results.
