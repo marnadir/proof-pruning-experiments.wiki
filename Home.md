@@ -76,12 +76,12 @@ So the file `ExistCycle.direct.queries` will be the same as above minus but with
 
 ## Experiments Implemented in Java
 
-The Java main class `org.liveontologies.pinpointing.RunProofsExperiments`
+The Java main class `org.liveontologies.pinpointing.RunProofExperiments`
 runs a pruning proofs algorithm that
-implement the interface `org.liveontologies.puli.pinpointing.MinimalSubsetsFromProofs` from [PULi](https://github.com/liveontologies/puli).
+run the class`org.liveontologies.puli.pinpointing.PrunedProofComputation` from [PULi](https://github.com/liveontologies/puli).
 The corresponding shell script can be used as follows:
 ```
-$ ./bin/run_justification_experiments.sh ${options} ${record} ${queries} ${experiment} -- ${experiment_arguments}
+$ ./bin/run_proof_experiments.sh ${options} ${record} ${queries} ${experiment} -- ${experiment_arguments}
 ```
 The important options and arguments are:
  * __`-h`__: prints the help message and exit
